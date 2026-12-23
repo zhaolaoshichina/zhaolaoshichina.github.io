@@ -454,6 +454,29 @@ ul.clean strong{color:var(--ink)}
 }
 .page-end{margin-top:36px;display:flex;gap:12px;flex-wrap:wrap}
 
+/* ---------- 公众号文章卡片 ---------- */
+.article-card{
+  margin-top:22px;display:flex;align-items:center;justify-content:space-between;gap:26px;
+  background:linear-gradient(135deg,#ffffff 0%,#f6faf7 100%);
+  border:1px solid var(--line);border-radius:20px;padding:26px 30px;
+  box-shadow:var(--shadow-sm);transition:transform .3s ease,box-shadow .3s ease,border-color .3s ease;
+}
+.article-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-md);border-color:#d5e8da;text-decoration:none}
+.article-card .art-main{min-width:0}
+.article-card .art-tag{
+  display:inline-block;font-size:12px;font-weight:700;letter-spacing:.06em;
+  color:#1d7a44;background:#e9f7ee;padding:4px 11px;border-radius:999px;margin-bottom:10px;
+}
+.article-card h3{font-family:var(--serif);font-size:20px;line-height:1.5;color:var(--ink);margin:0 0 8px}
+.article-card p{margin:0;color:var(--muted);font-size:14.5px;line-height:1.85}
+.article-card .art-btn{
+  flex:none;display:inline-flex;align-items:center;gap:8px;
+  background:var(--navy);color:#fff;font-size:14.5px;font-weight:600;
+  padding:12px 24px;border-radius:999px;box-shadow:0 12px 24px -14px rgba(27,58,99,.85);
+  transition:gap .25s ease,transform .25s ease;
+}
+.article-card .art-btn:hover{text-decoration:none;gap:12px;transform:translateY(-2px)}
+
 /* ---------- 入场动效（仅 JS 可用时启用） ---------- */
 .js .reveal{opacity:0;transform:translateY(20px);transition:opacity .7s ease,transform .75s cubic-bezier(.2,.7,.2,1)}
 .js .reveal.in{opacity:1;transform:none}
@@ -505,4 +528,9 @@ ul.clean strong{color:var(--ink)}
   .portrait-tag{right:-4px}
   .portrait-badge{left:-10px;bottom:18px}
   .card{padding:24px 22px}
+}
+
+@media(max-width:720px){
+  .article-card{flex-direction:column;align-items:flex-start;padding:22px 20px;gap:16px}
+  .article-card h3{font-size:18px}
 }
