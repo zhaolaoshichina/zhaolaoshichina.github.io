@@ -468,6 +468,8 @@ ul.clean strong{color:var(--ink)}
   color:#1d7a44;background:#e9f7ee;padding:4px 11px;border-radius:999px;margin-bottom:10px;
 }
 .article-card h3{font-family:var(--serif);font-size:20px;line-height:1.5;color:var(--ink);margin:0 0 8px}
+.article-card.zhihu .art-tag{color:#1a5fd0;background:#e8f0fe}
+.article-card.zhihu .art-btn{background:#1a5fd0;box-shadow:0 12px 24px -14px rgba(26,95,208,.85)}
 .article-card p{margin:0;color:var(--muted);font-size:14.5px;line-height:1.85}
 .article-card .art-btn{
   flex:none;display:inline-flex;align-items:center;gap:8px;
