@@ -7,6 +7,8 @@
 <meta name="description" content="赵老师（赵新刚）基于15年初高中一线教学提炼的学习理念：以真懂为目标，以思维为主线，以刻意训练为路径，以智慧为方向，以AI为磨刀石。学习是练出来的，AI是磨刀石而不是枪手。">
 <meta name="author" content="赵新刚">
 <link rel="canonical" href="https://zhaoxiaozhang.cn/philosophy.html">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js');</script>
 <script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
 
 <script type="application/ld+json">
@@ -57,81 +59,15 @@
   ]
 }
 </script>
-
-<style>
-:root{
-  --bg:#f7f6f2; --surface:#ffffff; --ink:#1d2430; --muted:#5c6675;
-  --line:#e4e2da; --accent:#3f5b8c; --accent-soft:#eaeff8; --amber:#a9741f;
-  --radius:14px; --maxw:920px;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);
-  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
-  line-height:1.8;-webkit-font-smoothing:antialiased}
-a{color:var(--accent);text-decoration:none}
-a:hover{text-decoration:underline}
-.wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
-header{position:sticky;top:0;z-index:10;background:rgba(247,246,242,.92);
-  backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.nav{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
-.brand{font-weight:700;font-size:17px;letter-spacing:.02em;white-space:nowrap}
-.brand span{color:var(--accent)}
-nav a{margin-left:20px;font-size:14px;color:var(--muted);white-space:nowrap}
-nav a:hover{color:var(--accent)}
-.back{display:inline-block;margin:26px 0 0;font-size:13px;color:var(--muted)}
-section{padding:56px 0;border-bottom:1px solid var(--line)}
-section:last-of-type{border-bottom:none}
-.eyebrow{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);font-weight:700;margin:0 0 12px}
-h1{font-size:clamp(30px,5vw,48px);line-height:1.2;margin:0 0 20px;letter-spacing:-.02em}
-h2{font-size:clamp(22px,3.4vw,30px);margin:0 0 20px;letter-spacing:-.01em}
-h3{font-size:17px;margin:0 0 8px}
-.subtitle{font-size:17px;color:var(--muted);font-weight:400;margin-top:-8px}
-.lead{font-size:18px;color:var(--muted);max-width:720px;margin:0 0 24px}
-.hero{padding:60px 0 50px}
-.oneline{background:var(--accent);color:#fff;border-radius:var(--radius);padding:26px 30px;margin-top:28px}
-.oneline .lbl{font-size:12px;letter-spacing:.1em;color:#cdd9ef;font-weight:700}
-.oneline p{font-size:clamp(17px,2.6vw,22px);margin:10px 0 0;font-weight:600;line-height:1.6}
-.quote{border-left:4px solid var(--accent);background:var(--accent-soft);
-  border-radius:0 12px 12px 0;padding:16px 22px;margin:20px 0;color:var(--ink);font-size:15.5px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
-.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
-.card .num{color:var(--amber);font-weight:700;font-size:13px;margin-bottom:6px}
-.card p{margin:0;color:var(--muted);font-size:14.5px}
-table{width:100%;border-collapse:collapse;margin-top:16px;font-size:14.5px;background:var(--surface);
-  border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
-th,td{text-align:left;padding:13px 16px;border-bottom:1px solid var(--line);vertical-align:top}
-th{background:var(--accent-soft);color:var(--accent);font-weight:600;font-size:13.5px}
-tr:last-child td{border-bottom:none}
-td:first-child{font-weight:600;white-space:nowrap;color:var(--ink)}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
-.two .box{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
-.two .box h4{margin:0 0 8px;font-size:15px;color:var(--accent)}
-.two .box p{margin:0;color:var(--muted);font-size:14px}
-ul.clean{margin:14px 0 0;padding-left:20px;color:var(--muted);font-size:14.5px}
-ul.clean li{margin-bottom:8px}
-details{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin-bottom:10px}
-summary{cursor:pointer;font-weight:600;font-size:15.5px;list-style:none}
-summary::-webkit-details-marker{display:none}
-summary:before{content:"+";color:var(--accent);font-weight:700;margin-right:10px;font-size:18px}
-details[open] summary:before{content:"−"}
-details p{margin:12px 0 0;color:var(--muted);font-size:14.5px}
-.note{background:#fff8e8;border:1px solid #f0dfb8;color:#7a5a1e;border-radius:10px;padding:14px 18px;font-size:13px;margin-top:24px}
-footer{padding:34px 0;color:var(--muted);font-size:13px;text-align:center}
-@media(max-width:640px){
-  nav a{margin-left:11px;font-size:12px}.brand{font-size:14px}
-  .nav{flex-wrap:wrap;height:auto;padding:12px 0}.two{grid-template-columns:1fr}
-  table{font-size:13px}th,td{padding:10px}
-}
-</style>
 </head>
 <body>
 <header>
   <div class="wrap nav">
-    <div class="brand">赵校长<span>.</span></div>
+    <a class="brand" href="index.html">赵校长<span>.</span></a>
     <nav>
       <a href="index.html#about">关于</a>
-      <a href="philosophy.html">学习理念</a>
+      <a href="#top">学习理念</a>
+      <a href="index.html#courses">往期视频</a>
       <a href="index.html#timeline">经历</a>
       <a href="index.html#social">关注我</a>
       <a href="index.html#contact">联系</a>
@@ -140,95 +76,111 @@ footer{padding:34px 0;color:var(--muted);font-size:13px;text-align:center}
 </header>
 
 <main>
-  <section class="hero">
-    <div class="wrap">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
       <a class="back" href="index.html">← 返回首页</a>
-      <p class="eyebrow" style="margin-top:26px">赵老师的学习理念</p>
-      <h1>学习是练出来的：<br>一套以思维为本的学习观</h1>
-      <p class="subtitle">基于一线教学谈话的系统梳理</p>
-      <p class="lead">AI 连压轴题都能写清楚之后，"还要不要学数学""学这些科目还有什么意义"成了绕不开的问题。赵老师（赵新刚）基于 15 年初高中一线教学，把散落在口语里的经验梳理成一套完整的学习理念。</p>
-      <div class="oneline">
-        <div class="lbl">一句话概括</div>
-        <p>以真懂为目标，以思维为主线，以刻意训练为路径，以智慧为方向，以 AI 为磨刀石。</p>
+      <div style="margin-top:34px">
+        <p class="eyebrow">赵老师的学习理念</p>
+        <h1>学习是练出来的：<br>一套以思维为本的学习观</h1>
+        <p class="subtitle">基于一线教学谈话的系统梳理</p>
+        <p class="lead">AI 连压轴题都能写清楚之后，"还要不要学数学""学这些科目还有什么意义"成了绕不开的问题。赵老师（赵新刚）基于 15 年初高中一线教学，把散落在口语里的经验梳理成一套完整的学习理念。</p>
+        <div class="oneline">
+          <div class="lbl">一句话概括</div>
+          <p>以真懂为目标，以思维为主线，以刻意训练为路径，以智慧为方向，以 AI 为磨刀石。</p>
+        </div>
       </div>
     </div>
   </section>
 
   <section>
     <div class="wrap">
-      <p class="eyebrow">总纲</p>
-      <h2>知识是载体，思维是目的</h2>
-      <p class="lead">学习就像人看东西：看到了什么、看到了什么层面，决定了你学到了什么层面。知识当然要学——不学知识，思维无处附着；但要弱化知识的作用，不把"背下来、做对了"当作学习的全部。未来最主要的，是思维。</p>
-      <div class="quote">「知识当然要学，但要弱化知识的作用，不是只学知识。未来最主要的，是思维。」</div>
+      <div class="sec-head reveal">
+        <p class="eyebrow">总纲</p>
+        <h2>知识是载体，思维是目的</h2>
+      </div>
+      <p class="lead reveal">学习就像人看东西：看到了什么、看到了什么层面，决定了你学到了什么层面。知识当然要学——不学知识，思维无处附着；但要弱化知识的作用，不把"背下来、做对了"当作学习的全部。未来最主要的，是思维。</p>
+      <div class="quote reveal">「知识当然要学，但要弱化知识的作用，不是只学知识。未来最主要的，是思维。」</div>
     </div>
   </section>
 
   <section>
     <div class="wrap">
-      <p class="eyebrow">总图</p>
-      <h2>七个层次的完整框架</h2>
-      <table>
-        <thead><tr><th>层次</th><th>主张</th><th>代表话</th></tr></thead>
-        <tbody>
-          <tr><td>学习观</td><td>看到什么层面就学到什么层面；亲身验证；知识是载体，思维是主线</td><td>「看到了什么层面，决定了你学到了什么层面」</td></tr>
-          <tr><td>目标观</td><td>真懂：能解决一类问题，拿到题干知道考什么、从哪下手</td><td>「你是真懂了吗？」</td></tr>
-          <tr><td>方法观</td><td>题型总结+方法总结；一题多解+多题一解；重推导；稳与准；反馈式复习；场景化</td><td>「最本质的问题是练习惯」</td></tr>
-          <tr><td>机制观</td><td>慢思考刻意训练→习惯→下意识→素养</td><td>「素养就是到了那个点不需要思考」</td></tr>
-          <tr><td>方向观</td><td>聪明管反应，智慧管方向；撞南墙还要反思；把规律用正</td><td>「聪明最主要的问题是缺乏价值指向」</td></tr>
-          <tr><td>条件观</td><td>自己做主才有发展空间；言传不如身教；改人先改认知</td><td>「你说什么不重要，你做什么才重要」</td></tr>
-          <tr><td>工具观</td><td>工具不是理念；无场景不学习；为用而学、需求先行；AI 用来练思维</td><td>「AI 能替你把题写完，替不了你真懂」</td></tr>
-        </tbody>
-      </table>
+      <div class="sec-head reveal">
+        <p class="eyebrow">总图</p>
+        <h2>七个层次的完整框架</h2>
+      </div>
+      <div class="table-wrap reveal">
+        <table>
+          <thead><tr><th>层次</th><th>主张</th><th>代表话</th></tr></thead>
+          <tbody>
+            <tr><td>学习观</td><td>看到什么层面就学到什么层面；亲身验证；知识是载体，思维是主线</td><td>「看到了什么层面，决定了你学到了什么层面」</td></tr>
+            <tr><td>目标观</td><td>真懂：能解决一类问题，拿到题干知道考什么、从哪下手</td><td>「你是真懂了吗？」</td></tr>
+            <tr><td>方法观</td><td>题型总结+方法总结；一题多解+多题一解；重推导；稳与准；反馈式复习；场景化</td><td>「最本质的问题是练习惯」</td></tr>
+            <tr><td>机制观</td><td>慢思考刻意训练→习惯→下意识→素养</td><td>「素养就是到了那个点不需要思考」</td></tr>
+            <tr><td>方向观</td><td>聪明管反应，智慧管方向；撞南墙还要反思；把规律用正</td><td>「聪明最主要的问题是缺乏价值指向」</td></tr>
+            <tr><td>条件观</td><td>自己做主才有发展空间；言传不如身教；改人先改认知</td><td>「你说什么不重要，你做什么才重要」</td></tr>
+            <tr><td>工具观</td><td>工具不是理念；无场景不学习；为用而学、需求先行；AI 用来练思维</td><td>「AI 能替你把题写完，替不了你真懂」</td></tr>
+          </tbody>
+        </table>
+      </div>
     </div>
   </section>
 
   <section>
     <div class="wrap">
-      <p class="eyebrow">目标观</p>
-      <h2>什么是"真懂"</h2>
+      <div class="sec-head reveal">
+        <p class="eyebrow">目标观</p>
+        <h2>什么是"真懂"</h2>
+      </div>
       <div class="two">
-        <div class="box"><h4>第一种"会"</h4><p>跟着老师，把答案一步一步捋出来。性质是复述路径，换个题可能又不会了。</p></div>
-        <div class="box"><h4>第二种"会"</h4><p>能解决这一类问题：拿到题干就知道在考什么、该从哪儿下手。性质是拥有方法，能认出来、能迁移。</p></div>
+        <div class="box reveal"><h4>第一种"会"</h4><p>跟着老师，把答案一步一步捋出来。性质是复述路径，换个题可能又不会了。</p></div>
+        <div class="box reveal"><h4>第二种"会"</h4><p>能解决这一类问题：拿到题干就知道在考什么、该从哪儿下手。性质是拥有方法，能认出来、能迁移。</p></div>
       </div>
-      <p style="color:var(--muted);margin-top:20px">衡量真懂的尺子，是能不能独立面对"这一类"，而不是这道题的答案有没有对上。"假懂"常见样子：公式忘了就做不出来、概念不清靠感觉做题、考场感觉能做对却没做对、只想拿到答案。</p>
-      <div class="quote">「老师讲完了，我想问你一句：你是真懂了吗？」</div>
+      <p class="body-text reveal" style="margin-top:22px">衡量真懂的尺子，是能不能独立面对"这一类"，而不是这道题的答案有没有对上。"假懂"常见样子：公式忘了就做不出来、概念不清靠感觉做题、考场感觉能做对却没做对、只想拿到答案。</p>
+      <div class="quote reveal">「老师讲完了，我想问你一句：你是真懂了吗？」</div>
     </div>
   </section>
 
   <section>
     <div class="wrap">
-      <p class="eyebrow">方法观</p>
-      <h2>把知识用成工具的几种功夫</h2>
+      <div class="sec-head reveal">
+        <p class="eyebrow">方法观</p>
+        <h2>把知识用成工具的几种功夫</h2>
+      </div>
       <div class="grid">
-        <article class="card"><div class="num">01</div><h3>总结：两回事</h3><p>题型总结（这类题长什么样、从哪下手）与方法总结（解这类题有哪些招）是两回事。工具箱思维：不问"我会了没有"，而问"工具箱全不全、哪些格子还空着"。</p></article>
-        <article class="card"><div class="num">02</div><h3>一题多解</h3><p>练的不是招，是"习惯性"：一个题来了，总琢磨能不能用其他方式。平时把每条路都走一遍，考场上才有多条路可选。</p></article>
-        <article class="card"><div class="num">03</div><h3>重推导</h3><p>检验标准很朴素：公式在面前，你知不知道它是怎么来的？给自己找一个有根据的点，就能找到它的源头。用 AI 时也一路追问"你从哪找的？原理是啥？"</p></article>
-        <article class="card"><div class="num">04</div><h3>稳与准</h3><p>中等段位的真正门槛不是不努力，是不稳不准。检查一般能多拿 10 分以上。做错题先归因（计算错还是思路错），不是重做一遍。</p></article>
-        <article class="card"><div class="num">05</div><h3>反馈式复习</h3><p>让"生"的地方自己浮出来：把模棱两可、似是而非、印象不深的内容挑出来再复习，比平均用力重背有效得多。</p></article>
-        <article class="card"><div class="num">06</div><h3>场景化</h3><p>无场景不学习。先让问题发生在真实情境里，知识才有地方落脚；为了用而学，需求先行。</p></article>
+        <article class="card reveal"><div class="num">01</div><h3>总结：两回事</h3><p>题型总结（这类题长什么样、从哪下手）与方法总结（解这类题有哪些招）是两回事。工具箱思维：不问"我会了没有"，而问"工具箱全不全、哪些格子还空着"。</p></article>
+        <article class="card reveal"><div class="num">02</div><h3>一题多解</h3><p>练的不是招，是"习惯性"：一个题来了，总琢磨能不能用其他方式。平时把每条路都走一遍，考场上才有多条路可选。</p></article>
+        <article class="card reveal"><div class="num">03</div><h3>重推导</h3><p>检验标准很朴素：公式在面前，你知不知道它是怎么来的？给自己找一个有根据的点，就能找到它的源头。用 AI 时也一路追问"你从哪找的？原理是啥？"</p></article>
+        <article class="card reveal"><div class="num">04</div><h3>稳与准</h3><p>中等段位的真正门槛不是不努力，是不稳不准。检查一般能多拿 10 分以上。做错题先归因（计算错还是思路错），不是重做一遍。</p></article>
+        <article class="card reveal"><div class="num">05</div><h3>反馈式复习</h3><p>让"生"的地方自己浮出来：把模棱两可、似是而非、印象不深的内容挑出来再复习，比平均用力重背有效得多。</p></article>
+        <article class="card reveal"><div class="num">06</div><h3>场景化</h3><p>无场景不学习。先让问题发生在真实情境里，知识才有地方落脚；为了用而学，需求先行。</p></article>
       </div>
     </div>
   </section>
 
   <section>
     <div class="wrap">
-      <p class="eyebrow">机制观</p>
-      <h2>从刻意训练到"不需要思考"</h2>
-      <p class="lead">为什么懂了方法还不够，非要练？平时做题是慢思考：校验、反思、纠正，反复纠正多了，下一次出手时你也没思考，就已经潜移默化走那条路了。考场上靠的是下意识——条件反射地出手。</p>
-      <div class="quote">「什么叫素养？就是到了那个点不需要思考。你想什么不重要，你做什么才重要；你反复做那件事，最后的结果就是本能。」</div>
-      <p style="color:var(--muted)">高中考试很大程度上是在筛选思考习惯和模式。把训练方向对准思维，比多刷几本题重要得多。</p>
+      <div class="sec-head reveal">
+        <p class="eyebrow">机制观</p>
+        <h2>从刻意训练到"不需要思考"</h2>
+      </div>
+      <p class="lead reveal">为什么懂了方法还不够，非要练？平时做题是慢思考：校验、反思、纠正，反复纠正多了，下一次出手时你也没思考，就已经潜移默化走那条路了。考场上靠的是下意识——条件反射地出手。</p>
+      <div class="quote reveal">「什么叫素养？就是到了那个点不需要思考。你想什么不重要，你做什么才重要；你反复做那件事，最后的结果就是本能。」</div>
+      <p class="body-text reveal" style="margin-top:20px">高中考试很大程度上是在筛选思考习惯和模式。把训练方向对准思维，比多刷几本题重要得多。</p>
     </div>
   </section>
 
   <section>
     <div class="wrap">
-      <p class="eyebrow">方向观 · 条件观</p>
-      <h2>聪明之外，还要有智慧</h2>
+      <div class="sec-head reveal">
+        <p class="eyebrow">方向观 · 条件观</p>
+        <h2>聪明之外，还要有智慧</h2>
+      </div>
       <div class="two">
-        <div class="box"><h4>聪明管反应，智慧管方向</h4><p>聪明体现在技巧、反应，一听就能反应，又快又对；智慧是方向性——知道当下做的事是否指向未来、是否有帮助。聪明缺乏价值指向，智慧校准方向。</p></div>
-        <div class="box"><h4>撞了南墙，还得反思</h4><p>大智慧就是大苦难，小智慧就是小苦难。只有苦难能让人真正撞到南墙去反思；撞完不反思，就是白撞。三种反应里，只有"好好研究这件事应该怎么去想"长出智慧。</p></div>
+        <div class="box reveal"><h4>聪明管反应，智慧管方向</h4><p>聪明体现在技巧、反应，一听就能反应，又快又对；智慧是方向性——知道当下做的事是否指向未来、是否有帮助。聪明缺乏价值指向，智慧校准方向。</p></div>
+        <div class="box reveal"><h4>撞了南墙，还得反思</h4><p>大智慧就是大苦难，小智慧就是小苦难。只有苦难能让人真正撞到南墙去反思；撞完不反思，就是白撞。三种反应里，只有"好好研究这件事应该怎么去想"长出智慧。</p></div>
       </div>
-      <ul class="clean">
+      <ul class="clean reveal">
         <li><strong>自己做主，才有发展空间</strong>——任何选择都大不过人自己的选择；被迫学习的人，很难练出真正的思考习惯。</li>
         <li><strong>言传不如身教</strong>——孩子听你的话，更看你怎么做。父母遇事如何归因，比讲道理重要得多。</li>
         <li><strong>改人先改认知</strong>——外力只能搭桥，真正的改变发生在认知和行动里。</li>
@@ -239,10 +191,12 @@ footer{padding:34px 0;color:var(--muted);font-size:13px;text-align:center}
 
   <section>
     <div class="wrap">
-      <p class="eyebrow">工具观</p>
-      <h2>AI 是磨刀石，不是枪手</h2>
-      <p class="lead">工具不是理念。现在学习方法很多、AI 工具很强，但不需要每一种都学一遍，需要的是找到最能解决你问题的方法。判断一个工具要不要用，只问一句：它能不能解决我这个问题？</p>
-      <ul class="clean">
+      <div class="sec-head reveal">
+        <p class="eyebrow">工具观</p>
+        <h2>AI 是磨刀石，不是枪手</h2>
+      </div>
+      <p class="lead reveal">工具不是理念。现在学习方法很多、AI 工具很强，但不需要每一种都学一遍，需要的是找到最能解决你问题的方法。判断一个工具要不要用，只问一句：它能不能解决我这个问题？</p>
+      <ul class="clean reveal">
         <li><strong>无场景不学习</strong>——先针对这个人的场景，精准分析当下的问题，再选工具。</li>
         <li><strong>为用而学，需求先行</strong>——先想清楚我要什么结果，再用工具去达成；别人内置的"智能总结"不一定是你想要的。</li>
         <li><strong>课堂录音变笔记</strong>——录音丢给 AI 生成核心内容，设定身份让它总结例题、讲法、注意事项。</li>
@@ -250,15 +204,17 @@ footer{padding:34px 0;color:var(--muted);font-size:13px;text-align:center}
         <li><strong>试卷分析三件套</strong>——答案约束不跑偏、试卷给出考点、答题卡反映具体答了什么，逐题分析后再谈精准排课。</li>
         <li><strong>从找答案到追源头</strong>——用了 AI 还要追着问"你从哪找的？原理是啥？"，先拿结果再研究来源和原理。</li>
       </ul>
-      <div class="quote">「AI 能替你把题写完，替不了你真懂。正因为 AI 会做题，我们才更要把重心从'做完一道题'移到'练会一种想头'上。」</div>
+      <div class="quote reveal">「AI 能替你把题写完，替不了你真懂。正因为 AI 会做题，我们才更要把重心从'做完一道题'移到'练会一种想头'上。」</div>
     </div>
   </section>
 
   <section>
     <div class="wrap">
-      <p class="eyebrow">可直接引用的原话</p>
-      <h2>赵老师理念金句</h2>
-      <ul class="clean" style="font-size:15px">
+      <div class="sec-head reveal">
+        <p class="eyebrow">可直接引用的原话</p>
+        <h2>赵老师理念金句</h2>
+      </div>
+      <ul class="clean reveal" style="font-size:15px">
         <li>「学习其实就跟人看东西一样，看到了什么层面，决定了你学到了什么层面。」</li>
         <li>「知识当然要学，但要弱化知识的作用，不是只学知识。」</li>
         <li>「未来最主要的，是思维。」</li>
@@ -272,19 +228,27 @@ footer{padding:34px 0;color:var(--muted);font-size:13px;text-align:center}
         <li>「只有明确了你的需求，这个时候你才能真正找到符合你需求的内容。」</li>
         <li>「AI 能替你把题写完，替不了你真懂。」</li>
       </ul>
-      <div class="note">说明：本页内容整理自赵老师一线教学谈话，其中"分数段打法""考试筛选"等属一线教学经验判断，尚缺数据检验，引用时宜注明"据一线教学经验"。原始完整论文存于赵校长自媒体资料库。</div>
+      <div class="note reveal">说明：本页内容整理自赵老师一线教学谈话，其中"分数段打法""考试筛选"等属一线教学经验判断，尚缺数据检验，引用时宜注明"据一线教学经验"。原始完整论文存于赵校长自媒体资料库。</div>
     </div>
   </section>
 
   <section>
     <div class="wrap">
-      <p class="eyebrow">常见问题</p>
-      <h2>关于这套理念</h2>
-      <details open><summary>赵老师的学习理念是什么？</summary><p>以真懂为目标，以思维为主线，以刻意训练为路径，以智慧为方向，以 AI 为磨刀石。核心主张是学习是练出来的，知识是载体、思维是目的。</p></details>
-      <details><summary>AI 时代还要不要学数学？</summary><p>正因为 AI 会做题，才更要把重心从做完一道题移到练会一种想头上。AI 能替你把题写完，替不了你真懂。读题干找考点、卡住时换条路、做完知道这一招还能用在哪儿——这些能力长在孩子身上，AI 抢不走。</p></details>
-      <details><summary>什么是真懂？</summary><p>能解决一类问题，拿到题干就知道在考什么、从哪儿下手，而不是跟着老师把答案捋出来。衡量尺子是能不能独立面对"这一类"。</p></details>
-      <details><summary>什么是素养？</summary><p>素养就是到了那个点不需要思考。平时慢思考反复纠正，把正确动作经由刻意训练练成下意识，关键时刻条件反射地出手。</p></details>
-      <details><summary>AI 在学习中应该扮演什么角色？</summary><p>AI 是磨刀石，磨的是你自己的思维，不是替你写答案的枪手。前提是需求先行、无场景不学习，并追着 AI 问从哪找的、原理是什么。</p></details>
+      <div class="sec-head reveal">
+        <p class="eyebrow">常见问题</p>
+        <h2>关于这套理念</h2>
+      </div>
+      <div class="faq-wrap">
+        <details open><summary>赵老师的学习理念是什么？</summary><p>以真懂为目标，以思维为主线，以刻意训练为路径，以智慧为方向，以 AI 为磨刀石。核心主张是学习是练出来的，知识是载体、思维是目的。</p></details>
+        <details><summary>AI 时代还要不要学数学？</summary><p>正因为 AI 会做题，才更要把重心从做完一道题移到练会一种想头上。AI 能替你把题写完，替不了你真懂。读题干找考点、卡住时换条路、做完知道这一招还能用在哪儿——这些能力长在孩子身上，AI 抢不走。</p></details>
+        <details><summary>什么是真懂？</summary><p>能解决一类问题，拿到题干就知道在考什么、从哪儿下手，而不是跟着老师把答案捋出来。衡量尺子是能不能独立面对"这一类"。</p></details>
+        <details><summary>什么是素养？</summary><p>素养就是到了那个点不需要思考。平时慢思考反复纠正，把正确动作经由刻意训练练成下意识，关键时刻条件反射地出手。</p></details>
+        <details><summary>AI 在学习中应该扮演什么角色？</summary><p>AI 是磨刀石，磨的是你自己的思维，不是替你写答案的枪手。前提是需求先行、无场景不学习，并追着 AI 问从哪找的、原理是什么。</p></details>
+      </div>
+      <div class="page-end">
+        <a class="btn primary" href="index.html#contact">联系赵校长</a>
+        <a class="btn ghost" href="index.html">← 返回个人主页</a>
+      </div>
     </div>
   </section>
 </main>
@@ -294,12 +258,26 @@ footer{padding:34px 0;color:var(--muted);font-size:13px;text-align:center}
 </footer>
 <script>
 document.getElementById('year').textContent=new Date().getFullYear();
+// 分享链接环境下给站内链接自动带上 sharecode
 (function(){
   var sc=new URLSearchParams(location.search).get('sharecode');
   if(!sc) return;
-  document.querySelectorAll('a[href="index.html"]').forEach(function(a){
-    a.href='index.html?sharecode='+encodeURIComponent(sc);
+  document.querySelectorAll('a[href]').forEach(function(a){
+    var h=a.getAttribute('href')||'';
+    if(h.indexOf('index.html')===0){
+      var p=h.split('#');
+      a.href=p[0]+'?sharecode='+encodeURIComponent(sc)+(p[1]?'#'+p[1]:'');
+    }
   });
+})();
+// 滚动入场动效
+(function(){
+  var els=document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver' in window)){els.forEach(function(el){el.classList.add('in');});return;}
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){ if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);} });
+  },{threshold:.1,rootMargin:'0px 0px -36px 0px'});
+  els.forEach(function(el){io.observe(el);});
 })();
 </script>
 </body>
