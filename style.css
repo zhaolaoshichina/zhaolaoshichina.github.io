@@ -536,3 +536,20 @@ ul.clean strong{color:var(--ink)}
   .article-card{flex-direction:column;align-items:flex-start;padding:22px 20px;gap:16px}
   .article-card h3{font-size:18px}
 }
+
+/* ---------- 文章页 ---------- */
+.post{max-width:800px;margin:0 auto}
+.post p{font-size:16px;line-height:1.95;color:var(--ink-soft);margin:0 0 18px}
+.post h2{font-family:var(--serif);font-size:clamp(23px,2.8vw,29px);line-height:1.35;margin:6px 0 18px;color:var(--ink)}
+.post h2::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--amber-bright);margin-right:10px;vertical-align:middle;box-shadow:0 0 0 3px var(--amber-soft)}
+.post ul,.post ol{margin:0 0 20px;padding-left:23px;color:var(--ink-soft);font-size:15.5px;line-height:1.95}
+.post li{margin-bottom:9px}
+.post strong{color:var(--ink);font-weight:700}
+.post .table-wrap{margin:22px 0 24px}
+.post .callout,.post .case{background:#fff;border:1px solid var(--line);border-left:4px solid var(--amber-bright);border-radius:0 16px 16px 0;padding:20px 24px;margin:22px 0;box-shadow:var(--shadow-sm)}
+.post .callout p,.post .case p{margin:0;font-size:15px;line-height:1.9;color:var(--ink-soft)}
+.post .callout .lbl,.post .case .lbl{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.05em;color:var(--amber);background:var(--amber-soft);border:1px solid #f1e0bb;border-radius:999px;padding:3px 11px;margin-bottom:10px}
+.post .sign{margin:26px 0 0;padding:18px 22px;background:var(--navy-soft);border-radius:16px;font-size:14.5px;line-height:1.9;color:var(--ink-soft)}
+.post .page-end{margin-top:24px}
+.article-card.site .art-tag{color:#7a5a1e;background:var(--amber-soft)}
+.article-card.site .art-btn{background:var(--amber);box-shadow:0 12px 24px -14px rgba(184,119,20,.85)}
