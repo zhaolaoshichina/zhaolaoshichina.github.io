@@ -553,3 +553,13 @@ ul.clean strong{color:var(--ink)}
 .post .page-end{margin-top:24px}
 .article-card.site .art-tag{color:#7a5a1e;background:var(--amber-soft)}
 .article-card.site .art-btn{background:var(--amber);box-shadow:0 12px 24px -14px rgba(184,119,20,.85)}
+
+/* ---------- 本地家长常搜 ---------- */
+.local-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.local-card{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px 26px;box-shadow:var(--shadow-sm);transition:transform .3s ease,box-shadow .3s ease,border-color .3s ease}
+.local-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-md);border-color:#dfd3bd;text-decoration:none}
+.local-card .lc-tag{align-self:flex-start;font-size:12px;font-weight:700;letter-spacing:.05em;color:var(--navy);background:var(--navy-soft);border-radius:999px;padding:4px 11px;margin-bottom:12px}
+.local-card h3{font-family:var(--serif);font-size:19px;line-height:1.5;color:var(--ink);margin:0 0 8px}
+.local-card p{font-size:14.5px;line-height:1.8;color:var(--muted);margin:0 0 14px;flex:1}
+.local-card .lc-go{font-size:14px;font-weight:700;color:var(--amber)}
+@media(max-width:720px){.local-grid{grid-template-columns:1fr}.local-card{padding:20px}}
