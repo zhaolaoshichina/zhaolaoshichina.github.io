@@ -563,3 +563,5 @@ ul.clean strong{color:var(--ink)}
 .local-card p{font-size:14.5px;line-height:1.8;color:var(--muted);margin:0 0 14px;flex:1}
 .local-card .lc-go{font-size:14px;font-weight:700;color:var(--amber)}
 @media(max-width:720px){.local-grid{grid-template-columns:1fr}.local-card{padding:20px}}
+
+footer .owner{margin-top:6px;font-size:12px;opacity:.78}
